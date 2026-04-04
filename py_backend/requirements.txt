@@ -42,7 +42,7 @@ typing_inspection
 typing_extensions
 
 # LightRAG core dependencies
-lightrag-hku[api]==1.3.8
+lightrag-hku[api]==1.4.13rc1
 
 # OpenAI for LLM and embeddings (updated for compatibility)
 openai>=1.3.0
